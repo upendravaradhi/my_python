@@ -23,3 +23,9 @@
 #         continue
     
 #     print(i,end=' ')
+
+a=10
+# a++ and ++a
+print(a)
+
+
