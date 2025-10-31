@@ -47,9 +47,26 @@
 # print(a is b)
 # print(a is c)
 
+# a=10
+# b=20
+# print(10 <<2)
+# print(20>>3)
+
+# print(a & b)
+
+# a=300
+# a=300
+# print(a is a)
+
+# a=200
+# b=200
+# print(a is b)
+
+# a=200
+# b=200
+# print(a is b)
+
 a=10
 b=20
-print(10 <<2)
-print(20>>3)
-
-print(a & b)
+print(a or b)
+print(a and b)

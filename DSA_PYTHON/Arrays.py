@@ -98,3 +98,28 @@
 # result=find_index(arr,target)
 # print(result)
 
+import array as arr 
+# numbers=arr.array('i',[10,20,30,40,50])
+# print(numbers)
+
+# list=[11,22,33,44,55]
+# arr_1=arr.array('i',list)
+# for num in arr_1:
+#     print(num)
+
+
+# arr_2=arr.array('i',list)
+# arr_2.insert(2,3)
+# print(arr_2)
+
+# arr_2.remove(19)
+# print(arr_2)
+
+# Reverse an array
+list=[10,20,30,40,50]
+left,right=0,len(list)-1
+while left<=right:
+    list[left],list[right]=list[right],list[left]
+    left+=1
+    right-=1
+print(f"The Reversed_array:{list}")
