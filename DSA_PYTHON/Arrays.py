@@ -116,10 +116,15 @@ import array as arr
 # print(arr_2)
 
 # Reverse an array
-list=[10,20,30,40,50]
-left,right=0,len(list)-1
-while left<=right:
-    list[left],list[right]=list[right],list[left]
-    left+=1
-    right-=1
-print(f"The Reversed_array:{list}")
+# list=[10,20,30,40,50]
+# left,right=0,len(list)-1
+# while left<=right:
+#     list[left],list[right]=list[right],list[left]
+#     left+=1
+#     right-=1
+# print(f"The Reversed_array:{list}")
+
+
+# import array as arr
+# num=arr.array('i',[1,2,3,4,1.2])   # output is error because the 1.2 is not a integer
+# print(num)
