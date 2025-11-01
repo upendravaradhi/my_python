@@ -9,12 +9,14 @@
 # print(email.isalpha())
 # print(password.isalnum())
 
-s='uupendraa'
-freq={}
-for ch in s:
-    freq[ch]=freq.get(ch,0)+1
-for ch in s:
-    if freq[ch]==1:
-        print(ch)
-        break
+# First non repeating string
+
+# s='uupendraa'
+# freq={}
+# for ch in s:
+#     freq[ch]=freq.get(ch,0)+1
+# for ch in s:
+#     if freq[ch]==1:
+#         print(ch)
+#         break
 # print(freq)
